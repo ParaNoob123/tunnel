@@ -2,7 +2,7 @@
 
 # === Configuration ===
 REMOTE_HOST="tunnel.ryzencloud.fun"       # Put your VPS IPv4 here
-REMOTE_USER="tunneluser"        # VPS user
+REMOTE_USER="root"        # VPS user
 SSH_PORT=22                     # SSH port of your VPS
 
 # === Colors & Emojis ===
